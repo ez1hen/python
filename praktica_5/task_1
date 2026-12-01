@@ -1,0 +1,10 @@
+TAXES = 0.13
+
+income = float(input("Введите годовой доход: "))
+
+tax = income * TAXES
+after_taxes = income - tax
+
+print(f"Общий доход: {income:,.2f} руб.")
+print(f"Сумма налога: {tax:,.2f} руб.")
+print(f"Доход на руках: {after_taxes:,.2f} руб.")
