@@ -1,0 +1,23 @@
+import math
+
+PI = math.pi
+
+def calc_rectangle(width, height):
+    """Вычисляет площадь прямоугольника."""
+    return width * height
+
+def calc_circle(radius):
+    """Вычисляет площадь круга."""
+    return PI * radius ** 2
+
+width, height = map(float, input("Введите ширину и высоту: ").split())
+
+rectangle_result = calc_rectangle(width, height)
+
+print(f"Площадь прямоугольника: {rectangle_result:.2f}")
+
+radius = float(input("Введите радиус круга: "))
+
+circle_result = calc_circle(radius)
+
+print(f"Площадь круга: {circle_result:.2f}")
