@@ -1,0 +1,5 @@
+weight, height = map(float, input("Введите вес и рост: ").split())
+
+IMT = weight / (height * height)
+
+print(f"Ваш индекс массы тела: {IMT:.1f}")
