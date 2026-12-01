@@ -1,0 +1,7 @@
+import math
+
+x1, y1 = map(float, input("Введите X1 и Y1: ").split())
+x2, y2 = map(float, input("Введите X2 и Y2: ").split())
+
+distance = math.sqrt((x1-x2) ** 2 + (y1-y2) ** 2)
+print(f"Расстояние между точками: ({x1}, {y1}) и ({x2}, {y2}) равно {distance:.2f}")
