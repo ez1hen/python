@@ -1,0 +1,50 @@
+# Цены напитков
+COFFEE = 120
+TEA = 80
+JUICE = 100
+WATER = 50
+LEMONADE = 90
+
+drink = input("Выберите напиток (1-5): ")
+quantity = int(input("Количество порций: "))
+
+match drink:
+    case "1":
+        name = "Кофе ☕"
+        price = COFFEE
+    case "2":
+        name = "Чай 🍵"
+        price = TEA
+    case "3":
+        name = "Сок 🧃"
+        price = JUICE
+    case "4":
+        name = "Вода 💧"
+        price = WATER
+    case "5":
+        name = "Лимонад 🥤"
+        price = LEMONADE
+    case _:
+        print("Ошибка: такого напитка нет")
+        exit()
+
+if quantity <= 0:
+    print("Количество должно быть больше нуля")
+    exit()
+
+total = price * quantity
+
+discount = input("Введите код скидки (или Enter): ")
+
+match discount.upper():
+    case "STUDENT":
+        final_price = total * 0.8
+    case _:
+        final_price = total
+
+print("\n===== КВИТАНЦИЯ КАФЕ =====")
+print(f"Напиток: {name}")
+print(f"Цена: {price} руб.")
+print(f"Количество: {quantity}")
+print(f"Сумма: {total} руб.")
+print(f"К оплате: {final_price:.0f} руб.")
