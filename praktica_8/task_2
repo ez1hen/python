@@ -1,0 +1,17 @@
+def check_even_numbers():
+    """Проверяет, являются ли все 10 чисел чётными."""
+    all_even = True
+
+    for i in range(10):
+        number = int(input(f"Введите число {i + 1}: "))
+
+        if number % 2 != 0:
+            all_even = False
+
+    if all_even:
+        print("YES")
+    else:
+        print("NO")
+
+
+check_even_numbers()
