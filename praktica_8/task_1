@@ -1,0 +1,9 @@
+def multi_table(number):
+    """Выводит таблицу умножения для заданного числа."""
+    for i in range(1, 11):
+        print(f"{number} x {i} = {number * i}")
+
+
+n = int(input("Введите натуральное число: "))
+
+multi_table(n)
