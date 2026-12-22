@@ -1,0 +1,12 @@
+word = input("Введите слово: ")
+
+# преобразуем слово в список символов
+letters = list(word)
+
+# перевернутая копия списка
+letters_sort = letters[::-1]
+
+if letters == letters_sort:
+    print("Это палиндром")
+else:
+    print("Не палиндром")
