@@ -1,0 +1,11 @@
+numbers = [15, 8, 23, 4, 12]
+
+print(f"Исходный список: {numbers}")
+
+# индекс мин. элемента
+min_index = numbers.index(min(numbers))
+
+# меняем первый и мин. местами
+numbers[0], numbers[min_index] = numbers[min_index], numbers[0]
+
+print(f"Изменённый список: {numbers}")
