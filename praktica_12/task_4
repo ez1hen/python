@@ -1,0 +1,13 @@
+marks = [5, 4, 3, 5, 2, 5, 4, 3, 5, 5]
+
+five = 0
+two = 0
+
+for mark in marks:
+    if mark == 5:
+        five += 1
+    elif mark == 2:
+        two += 1
+
+print(f"Кол-во пятёрок: {five}")
+print(f"Кол-во двоек: {two}")
